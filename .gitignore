@@ -1,0 +1,20 @@
+# Python
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Streamlit / local
+.streamlit/secrets.toml
+.DS_Store
+
+# Editor
+.idea/
+.vscode/
+*.swp
+
+# Env / secrets (keep the Druid `environment` compose file tracked)
+.env
+.env.*
